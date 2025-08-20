@@ -1,0 +1,77 @@
+body {
+  padding: 0;
+  margin: 0;
+  font-family: sans-serif;
+}
+#btn1 {
+  display: block;
+  margin: 30px;
+}
+
+.yellow {
+  width: 300px;
+  height: 300px;
+  border-radius: 10px;
+  background-color: yellow;
+}
+.green {
+  width: 300px;
+  height: 300px;
+  border-radius: 10px;
+  background-color: rgb(4, 246, 4);
+}
+.purple {
+  width: 300px;
+  height: 300px;
+  border-radius: 10px;
+  background-color: rgb(245, 14, 245);
+}
+h1 {
+  text-align: center;
+}
+.h1 {
+  background-color: gold;
+}
+#form {
+  display: grid;
+  grid-template-columns: 1fr;
+  width: 400px;
+  margin: 100px auto;
+  gap: 10px;
+  font-size: 17px;
+  background-color: antiquewhite;
+  border-radius: 10px;
+  padding: 12px;
+}
+
+#submit {
+  background-color: rgb(0, 136, 255);
+  color: white;
+  font-size: 17px;
+  padding: 10px;
+  width: 60%;
+  margin: 10px auto;
+  border-radius: 10px;
+}
+#info {
+  padding: 10px;
+  border-radius: 10px;
+}
+#username {
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.show {
+  width: 60%;
+  background-color: #d1d1d1;
+  border-radius: 10px;
+  font-size: 18;
+  padding: 25px;
+  margin: 10px auto;
+  text-align: center;
+}
+
+.show p {
+  text-align: left;
+}

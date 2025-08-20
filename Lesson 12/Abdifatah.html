@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abdifatah</title>
+  </head>
+  <body>
+    <script>
+      const home = "1. Balance\n 2. Deposit\n 3. Withdraw\n 4. Exit\n";
+      const home2 = "1. Go back\n2. Exit";
+      const pin = "1020"; /// pin.length
+      let balance = 500;
+
+      login();
+
+      function login() {
+        const checkPin = prompt("Enter Your Pin ");
+        if (checkPin == pin) {
+          Home();
+        } else if (checkPin != pin) {
+          const checkSecondTime = prompt(
+            `Your Pin is not Correct .\nPlease go back and try Again\n${home2}
+          `
+          );
+          switch (checkSecondTime) {
+            case "1":
+              login();
+              break;
+            default:
+              alert("Thank you. Good Bye");
+          }
+        }
+      }
+
+      function Home() {
+        const choice = prompt(` Please select your choice \n \n ${home} `);
+        switch (choice) {
+          case "1":
+            // Balance
+            balanceCkeck();
+            break;
+          case "2":
+            // Debosit
+            deposit();
+            break;
+          case "3":
+            // Withdraw
+            withDraw();
+            break;
+          default:
+            // Exit
+            alert(`thank You. Good Bye`);
+        }
+      }
+
+      function balanceCkeck() {
+        let GoBack = prompt(`Your Balance is : ${balance}$ \n\n${home2}`);
+        switch (GoBack) {
+          case "1":
+            Home();
+            break;
+          default:
+            alert("Thank you. Good Bye");
+        }
+      }
+
+      function deposit() {
+        let Kushubo = Number(prompt(`Enter the balance to Debosit`));
+        balance += Kushubo;
+        let successful = prompt(`
+          Deposit successful!\nYour new balance is: ${balance}$\n${home2}
+        `);
+        switch (successful) {
+          case "1":
+            Home();
+            break;
+          default:
+            alert("Thank you. Good Bye");
+        }
+      }
+
+      function withDraw() {
+        let kalabax = Number(prompt(`Enter the amount to withdraw`));
+        if (balance < kalabax) {
+          alert(`Insufficient balance \nPlease try again`);
+          withDraw();
+        } else {
+          balance -= kalabax; // balance = balance - kalabax
+          let done = prompt(`
+            Withdrawal successful! \nYour new balance is: ${balance}$\n${home2}
+          `);
+          switch (done) {
+            case "1":
+              Home();
+              break;
+            default:
+              alert("Thank you. Good Bye");
+          }
+        }
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Lesson 19</title>
+  </head>
+  <body>
+    <!-- Dark/Light Mode Toggle -->
+    <button id="themeToggle" class="theme-btn">🌙</button>
+    <h2>Add Product</h2>
+    <form id="productForm">
+      <input type="text" id="title" placeholder="Product Title" required />
+      <input type="text" id="image" placeholder="Image URL" required />
+      <input type="number" id="price" min="1" placeholder="Price" required />
+      <textarea
+        id="description"
+        placeholder="Product Description"
+        required
+      ></textarea>
+      <button type="submit">Add Product</button>
+    </form>
+
+    <h2>Products</h2>
+    <div class="container" id="productContainer"></div>
+    <script src="index.js"></script>
+  </body>
+</html>

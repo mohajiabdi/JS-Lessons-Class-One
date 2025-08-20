@@ -1,0 +1,241 @@
+/* Light Theme Variables */
+:root {
+  --card-bg: #ffffff;
+  --accent: #2563eb;
+  --muted: #6b7280;
+  --page-bg: linear-gradient(180deg, #f8fafc 0%, #eef2ff 100%);
+  --text-color: #000;
+}
+
+/* Dark Theme Variables */
+.dark-mode {
+  --card-bg: #1f2937;
+  --accent: #3b82f6;
+  --muted: #9ca3af;
+  --page-bg: linear-gradient(180deg, #111827 0%, #1f2937 100%);
+  --text-color: #f9fafb;
+}
+
+/* Page setup */
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--page-bg);
+  padding: 20px;
+  font-family: Inter, Arial, sans-serif;
+  color: var(--text-color);
+  transition: background 0.3s, color 0.3s;
+}
+
+/* -------------------- NAVIGATION -------------------- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--card-bg);
+  padding: 10px 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.nav-logo {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 15px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--text-color);
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.hamburger {
+  display: none;
+  background: var(--card-bg);
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: var(--text-color);
+}
+
+/* Mobile Menu */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background: var(--card-bg);
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  }
+  .nav-links.show {
+    display: flex;
+  }
+  .hamburger {
+    display: block;
+  }
+}
+
+/* -------------------- THEME TOGGLE BUTTON -------------------- */
+.theme-btn {
+  background: var(--card-bg);
+  border: none;
+  font-size: 1rem;
+  padding: 8px;
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* -------------------- FORM -------------------- */
+form {
+  background: var(--card-bg);
+  padding: 50px;
+  margin: 0 auto;
+  border-radius: 10px;
+  box-shadow: 0 8px 30px rgba(16, 24, 40, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 350px;
+  width: 100%;
+  margin-bottom: 20px;
+}
+form input,
+form textarea,
+form button {
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+}
+form button {
+  background: var(--accent);
+  color: white;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background 200ms ease;
+}
+form button:hover {
+  background: #1e4ed8;
+}
+h2 {
+  text-align: center;
+}
+
+/* -------------------- CARD CONTAINER -------------------- */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+/* -------------------- CARD -------------------- */
+.card {
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  max-height: 400px;
+  background: var(--card-bg);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: background 0.3s;
+}
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+.card-content {
+  padding: 15px;
+  flex-grow: 1;
+}
+.card h3 {
+  margin: 0 0 10px;
+}
+.price {
+  color: green;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+.buy-btn {
+  background: var(--accent);
+  color: white;
+  padding: 10px;
+  border: none;
+  width: 100%;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+/* Overlay */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+/* Modal box */
+.modal {
+  background: var(--card-bg);
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 400px;
+  width: 100%;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.modal h3 {
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.modal form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+}
+
+.modal form input,
+.modal form button {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #d1d5db;
+}
+
+.modal form button {
+  background: var(--accent);
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.modal form button:hover {
+  background: #1e4ed8;
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Lesson 20</title>
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-logo">My Store</div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-btn">🌙</button>
+        <button class="hamburger" id="hamburger">&#9776</button>
+      </div>
+    </nav>
+
+    <h2>Add Product</h2>
+    <form id="productForm">
+      <input type="text" id="title" placeholder="Product Title" required />
+      <input type="text" id="image" placeholder="Image URL" required />
+      <input type="number" id="price" min="1" placeholder="Price" required />
+      <textarea
+        id="description"
+        placeholder="Product Description"
+        required
+      ></textarea>
+      <button type="submit">Add Product</button>
+    </form>
+
+    <h2>Products</h2>
+    <div class="container" id="productContainer"></div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
