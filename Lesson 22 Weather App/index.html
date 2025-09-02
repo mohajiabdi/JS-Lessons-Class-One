@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <h1>Weather App</h1>
+      <button id="themeToggle">🌙</button>
+    </header>
+
+    <!-- Search -->
+    <section class="search-bar">
+      <input
+        type="text"
+        id="cityInput"
+        placeholder="Enter city (e.g. London)"
+      />
+      <button id="searchBtn">Search</button>
+    </section>
+
+    <!-- Weather Display -->
+    <main class="container">
+      <!-- Current Weather -->
+      <section class="weather-card" id="currentWeather">
+        <h2>Loading...</h2>
+        <p class="date"></p>
+        <p class="temp"></p>
+        <p class="condition"></p>
+      </section>
+
+      <!-- Forecast -->
+      <section class="forecast" id="forecast">
+        <h3>Forecast</h3>
+        <div class="forecast-grid" id="forecastGrid">
+          <!-- Filled dynamically -->
+          <h1>Loading...</h1>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>
+        Weather data by
+        <a href="https://open-meteo.com/" target="_blank">Open-Meteo</a>
+      </p>
+    </footer>
+
+    <script src="index.js"></script>
+  </body>
+</html>
